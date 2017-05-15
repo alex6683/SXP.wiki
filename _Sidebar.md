@@ -1,4 +1,10 @@
-Preface
+### Home
 
 
-[Preface](https://github.com/alex6683/SXP/wiki/Preface)
+
+## Preface
+
+[Ethereum](https://github.com/alex6683/SXP/wiki/Preface)
+
+
+## Technical ASpects
