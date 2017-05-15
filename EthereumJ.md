@@ -1,4 +1,2 @@
 # Introduction
 
-Among all the clients of Ethereum, we had to choose one that fitted best our needs. SXP was developed in Java, and we had to create an API that could easily be integrated within SXP. two of the most efficient and actively developed clients are geth and EthereumJ. geth make usage of C++ and command-line interface and that is why we chose EthereumJ, mostly for integration purposes, although geth is slightly more efficient and more easy to began with. We recommend taking a look at this client to understand the process of syncing and sending transactions to the blockchain.  
-So [EthereumJ](https://github.com/ethereum/ethereumj) is a pure Java implementation of the Ethereum Protocol. It allows to sync to any Ethereum blockchain, compiling and deploying SmartContracts, and it is highly adjustable to one's needs.
