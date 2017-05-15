@@ -6,6 +6,4 @@ Why did we choose Ethereum ? Well, our goal is to deploy and runs SmartContracts
 
 ## SmartContracts 
 
-SmartContract are a specific type of contract which you can deploy on a blockchain. It is formally speaking a computable contract that has been made tamper-proof by being run on a decentralized computing network. A SmartContract consists in a piece of code deployed and stored onto the blockchain. It then wait for a transaction that will initiate its "creation" and eventually other transactions to call the SmartContract's inherent functions. Smartcontract are written in
-  
-## Usage  
+SmartContract are a specific type of contract which you can deploy on a blockchain. It is formally speaking a computable contract that has been made tamper-proof by being run on a decentralized computing network. A SmartContract consists in a piece of code deployed and stored onto the blockchain. It then wait for a transaction that will initiate its "creation" and eventually other transactions to call the SmartContract's inherent functions. Smartcontract are mostly written in [Solidity](https://solidity.readthedocs.io/en/develop/), a language similar to JavaScript.
