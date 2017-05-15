@@ -1,4 +1,9 @@
 #EthereumJ  
-## Introduction  
-  
-## Usage
+## Introduction
+
+Among all the clients of Ethereum, we had to choose one that fitted best our needs. SXP was developed in Java, and we had to create an API that could easily be integrated within SXP. two of the most efficient and actively developed clients are geth and EthereumJ. geth make usage of C++ and command-line interface and that is why we chose EthereumJ, mostly for integration purposes, although geth is slightly more efficient and more easy to began with. We recommend taking a look at this client to understand the process of syncing and sending transactions to the blockchain.  
+So [EthereumJ](https://github.com/ethereum/ethereumj) is a pure Java implementation of the Ethereum Protocol. It allows to sync to any Ethereum blockchain, compiling and deploying SmartContracts, and it is highly adjustable to one's needs.
+ 
+## Usage  
+
+The first step consists in writing your SmartContract with all its clauses and eventually the function you want him to execute via a transaction. Once you've done this, you have to compile your contract to ensure it is syntactically correct and minimize the risks of having troubles with your contract once deployed on the blockchain. If your contract compiles fine, then the next step consists in syncing the blockchain, because you can't interact with a blockchain until she is fully synced to your node. Once the sync is done, you have to use a listener to keep having a log of events on what is happening on the blockchain. You can then deploy your contract via a transaction, and call its inherent functions if it has some. All the transactions will be written on the blockchain and accessible for everyone.
