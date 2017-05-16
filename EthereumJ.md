@@ -65,7 +65,7 @@ Note that you can adjust everything to your needs, from the type of the synchron
 ### Synchronization
 
 In order to synchronize with a blockchain, you need to make use of the following function (from [EthereumFactory](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/facade/EthereumFactory.java)) :  
-`Ethereum ethereum = EthereumFactory.createEthereum(SampleConfig.class);`
+`Ethereum ethereum = EthereumFactory.createEthereum(SampleConfig.class);`  
 Note that we pass the configuration as a parameter to the function.  
 Once you've successfully began the synchronization, you need to add a "listener" to keep tracking the instance life-cycle from node discovery till the sync completion :  
 ```
