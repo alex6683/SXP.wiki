@@ -24,7 +24,7 @@ The blockchain is a relatively recent and complex subject so there are no really
 ## Ether  
 
 According to Wikipedia, a cryptocurrency (or crypto currency) is a digital asset designed to work as a medium of exchange using cryptography to secure the transactions and to control the creation of additional units of the currency. Cryptocurrencies are a subset of alternative currencies, or specifically of digital currencies.  
-So, ether is a cryptocurrency which was created specifically for the Ethereum's blockchain needs. It is a necessary element -- a fuel -- for operating the distributed application platform Ethereum. It is a form of payment made by the clients of the platform to the machines executing the requested operations. To put it another way, ether is the incentive ensuring that developers write quality applications (wasteful code costs more), and that the network remains healthy (people are compensated for their contributed resources). See [here](https://ethereum.org/ether) for more.
+So, ether is a cryptocurrency which was created specifically for the Ethereum's blockchain needs. It is a necessary element -- a fuel -- for operating the distributed application platform Ethereum. It is a form of payment made by the clients of the platform to the machines executing the requested operations. To put it another way, ether is the incentive ensuring that developers write quality applications (wasteful code costs more), and that the network remains healthy (people are compensated for their contributed resources). See [here](http://www.ethdocs.org/en/latest/ether.html) for more.
 
 ## Mining
 
