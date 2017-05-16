@@ -6,34 +6,4 @@ Our Establisher Protocol consists in the complete signature process, by retrievi
 
 We begin by retrieving the users and updating the Entity accordingly. the initialization is made by a user deploying or not the contract. We retrieve the blockchain contract and we set the parties accordingly. if the user want to deploy the contract we add a listener and we check that the contract has not already been deployed. if not, we launch the deploying process.
 
-```
-public void initialize(BlockChainContract bcContract, boolean deploy) {
-        this.initialize(bcContract);
-
-        establisherService.addListener(new ServiceListener() {
-            @Override
-            public void notify(Messages messages) {
-                BigInteger otherPart = ByteUtil.bytesToBigInteger(Hex.decode(messages.getMessage("sourceId"))) ;
-                String addrContract = messages.getMessage("contract") ;
-                if(!ethContract.isDeployed()) {
-                    ethContract.setContractAdr(Hex.decode(addrContract)) ;
-                }
-            }
-        }, establisherUser.getEthKeys().toString())  ;
-
-        if(deploy && !ethContract.isDeployed()) {
-            new DeployContract(sync, ethContract, establisherUser.getEthKeys()).run();
-            new SolidityConstructor(
-                    sync,
-                    ethContract,
-                    ByteUtil.bigIntegerToBytes(establisherUser.getEthKeys().getPublicKey()),
-                    ByteUtil.bigIntegerToBytes(othersParties.get(0).getPublicKey()),
-                    "",
-                    "",
-                    contract.getClauses().get(0),
-                    contract.getClauses().get(1)
-            ).run() ;
-        }
-}
-```
 We have another [constructor](https://github.com/alex6683/SXP/blob/develop/src/main/java/protocol/impl/BlockChainEstablisher.java) for the case the user does not want to deploy.
