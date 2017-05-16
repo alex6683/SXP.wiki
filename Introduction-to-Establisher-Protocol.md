@@ -4,7 +4,7 @@ The Establisher protocol consists in allowing two users of SXP to sign a contrac
   
 ## Our Contract, Signature Protocol
 
-Our SmartContract was written in Solidity, and consists of a signature of the trade by the two users. the SmartContract contains the clauses written in the entity, and allows them to ensure they did not changed before and after the signature. Only one of the two users bonded by the contract can call the signature of the SmartContract and if one of the users doesn't sign for some reason, the trade is canceled and all the funds and the corresponding items are returned to their respective owners (since they have not been traded).  
+Our SmartContract was written in Solidity, and consists of a signature of the trade by the two users. The SmartContract contains the clauses written in the "SXP contract" refereed to as an entity, and allows the two peers to ensure the clauses did not changed during the process of deployment and signature. Only one of the two users bonded by the contract can call the signature of the SmartContract and if one of the users doesn't sign for some reason, the trade is canceled and all the funds and the corresponding items are returned to their respective owners (since they have not been traded).  
   
 ## Integration of EthereumJ API  
 
