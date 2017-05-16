@@ -1,6 +1,6 @@
 ## About Ethereum  
 
-So why did we choose Ethereum ? Well, our goal is to deploy and runs SmartContracts between two users, and that is exactly what Ethereum allows us to do. Ethereum enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counter-party risk. And all of this with a juridical value. In order to run Ethereum you need to use an Ethereum client, and we chose EthereumJ for integration purposes.
+So why did we choose Ethereum ? Well, our goal is to deploy and runs SmartContracts between two users, and that is exactly what Ethereum allows us to do. Ethereum enables developers to create markets, store registries of debts or promises, move funds in accordance with instructions given long in the past (like a will or a futures contract) and many other things that have not been invented yet, all without a middle man or counter-party risk. And all of this with a juridical value. In order to run Ethereum you need to use an Ethereum client, and we chose [EthereumJ](https://github.com/alex6683/SXP/wiki/EthereumJ) for integration purposes.
 
 ## SmartContract
 
@@ -21,7 +21,7 @@ Here the `msg.sender` keyword returns the address of the peer who _called_ the f
 Also note that you need to specify the compiler version at the top of your contract in the form :  
 `pragma solidity ^0.4.10;`
 
-In order to fully understand SmartContract's, take a look at the [Solidity Documentation](http://solidity.readthedocs.io/en/develop).
+In order to fully understand SmartContracts, take a look at the [Solidity Documentation](http://solidity.readthedocs.io/en/develop).
 
 ## Blockchain  
 
