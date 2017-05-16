@@ -125,7 +125,7 @@ See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src
 
 ### Compiling and Deploying a Contract
 
-A contract can be deployed to the blockchain by sending a transaction, where the `byte[] receiveAddress` field is `null`. But before sending the transaction to deploy the contract, you need to compile it. If you wrote your contract within the [SolidityBrowser](https://ethereum.github.io/browser-solidity), you can actually check if it compiles or not. With EthereumJ, the compilation is done using the [solcJ](https://github.com/ether-camp/solcJ) compiler :  
+A contract can be deployed to the blockchain by sending a transaction, where the `byte[] receiveAddress` field is `null`. But before sending the transaction to deploy the contract, you need to compile it. If you wrote your contract within the [SolidityBrowser](https://ethereum.github.io/browser-solidity), you can actually check if it compiles or not. With EthereumJ, the compilation is done using the [solcJ](https://github.com/ether-camp/solcJ) compiler. Note that your contract must be stored in a String to be compiled :  
 ```
 logger.info("Compiling contract...");
 SolidityCompiler.Result result = compiler.compileSrc(contract.getBytes(), true, true,
