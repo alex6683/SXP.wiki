@@ -14,4 +14,4 @@ Once the initialization is done, the address of the contract (if deployed) is sh
 
 ### Verifications
 
-The verifications are made via the use of getters, and ensure that the contract is finalized only the two users have signed. If not, the protocol is aborted and the trade canceled.
+The verifications are made via the use of getters, and ensure that the contract is finalized only if the two users have signed. If not, the protocol is aborted and the trade canceled.
