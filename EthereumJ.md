@@ -29,6 +29,7 @@ You can run your project from your IDE, or from the command line using this :
 ```
 
 ## Introduction to the Protocol
+### Configuration  
 
 As said before, our goal is to sync the blockchain, add a listener, compile and deploy our contract to the blockchain and then call its inherent functions.  
 In order to run our tests we are using the *Ropsten Testnet Blockchain* so we don't need to pay _real_ ether for every transaction we send. In order to synchronize with Ropsten, you need to edit the [configuration file](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/resources/ethereumj.conf) of EthereumJ to your needs. for instance : 
@@ -61,3 +62,36 @@ database {
 ```  
 Note that you can adjust everything to your needs, from the type of the synchronization to the folder where you want to store the database (i.e the blockchain).
  
+### Synchronization
+
+In order to synchronize with a blockchain, you need to make use of the following function (from [EthereumFactory](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/facade/EthereumFactory.java)) :  
+`Ethereum ethereum = EthereumFactory.createEthereum(SampleConfig.class);`
+Note that we pass the configuration as a parameter to the function.  
+Once you've successfully began the synchronization, you need to add a "listener" to keep tracking the instance life-cycle from node discovery till the sync completion :  
+```
+
+    /**
+     * The main EthereumJ callback.
+     */
+    EthereumListener listener = new EthereumListenerAdapter() {
+        @Override
+        public void onSyncDone(SyncState state) {
+            synced = true;
+        }
+/*...*/
+
+        @Override
+        public void onBlock(Block block, List<TransactionReceipt> receipts) {
+            bestBlock = block;
+            txCount += receipts.size();
+            for (TransactionReceipt receipt : receipts) {
+                gasSpent += ByteUtil.byteArrayToLong(receipt.getGasUsed());
+            }
+            if (syncComplete) {
+                logger.info("New block: " + block.getShortDescr());
+            }
+        }
+/*...*/
+};
+```
+
