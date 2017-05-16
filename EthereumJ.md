@@ -18,7 +18,7 @@ dependencies {
 }
 ```
 
-for the whole installation process, see the official repo [here](https://github.com/ethereum/ethereumj).
+For the whole installation process, see the official repo [here](https://github.com/ethereum/ethereumj).
 
 ## Running
 
@@ -64,8 +64,7 @@ Note that you can adjust everything to your needs, from the type of the synchron
  
 ### Synchronization
 
-In order to synchronize with a blockchain, you need to make use of the following function (from [EthereumFactory](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/facade/EthereumFactory.java)) :  
-`Ethereum ethereum = EthereumFactory.createEthereum(SampleConfig.class);`  
+In order to synchronize with a blockchain, you need to make use of the following function (from [EthereumFactory](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/facade/EthereumFactory.java)) : `Ethereum ethereum = EthereumFactory.createEthereum(SampleConfig.class);`  
 Note that we pass the configuration as a parameter to the function.  
 Once you've successfully began the synchronization, you need to add a "listener" to keep tracking the instance life-cycle from node discovery till the sync completion :  
 ```
