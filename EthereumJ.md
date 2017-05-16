@@ -94,4 +94,29 @@ EthereumListener listener = new EthereumListenerAdapter() {
 /*...*/
 };
 ```
+See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/samples/BasicSample.java) for a complete syncing sample with step-by-step tracking of the synchronization.  
+Once your sync is fully operational, you want to send a transaction to the blockchain. Tx's are sent the following way :  
+```
+    private TransactionReceipt sendTxAndWait(byte[] receiveAddress, byte[] data) throws InterruptedException {
+
+        byte[] senderPrivateKey = Hex.decode("");
+        byte[] fromAddress = ECKey.fromPrivate(senderPrivateKey).getAddress();
+        BigInteger nonce = ethereum.getRepository().getNonce(fromAddress);
+        Transaction tx = new Transaction(
+                ByteUtil.bigIntegerToBytes(nonce),
+                ByteUtil.longToBytesNoLeadZeroes(ethereum.getGasPrice()),
+                ByteUtil.longToBytesNoLeadZeroes(200000),
+                receiveAddress,
+                ByteUtil.bigIntegerToBytes(BigInteger.valueOf(1)),  // 1_000_000_000 gwei, 1_000_000_000_000L szabo, 1_000_000_000_000_000L finney, 1_000_000_000_000_000_000L ether
+                data,
+                ethereum.getChainIdForNextBlock());
+
+        tx.sign(ECKey.fromPrivate(senderPrivateKey));
+        logger.info("<=== Sending transaction: " + tx);
+        ethereum.submitTransaction(tx);
+
+        return waitForTx(tx.getHash());
+}
+```
+See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/samples/SendTransaction.java) for a usage of this function.
 
