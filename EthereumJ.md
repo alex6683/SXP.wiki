@@ -95,6 +95,9 @@ EthereumListener listener = new EthereumListenerAdapter() {
 };
 ```
 See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/samples/BasicSample.java) for a complete syncing sample with step-by-step tracking of the synchronization.  
+
+### Sending Transactions
+
 Once your sync is fully operational, you want to send a transaction to the blockchain. Tx's are sent the following way :  
 ```
     private TransactionReceipt sendTxAndWait(byte[] receiveAddress, byte[] data) throws InterruptedException {
@@ -119,4 +122,6 @@ Once your sync is fully operational, you want to send a transaction to the block
 }
 ```
 See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/java/org/ethereum/samples/SendTransaction.java) for a usage of this function.
+
+You can see if your Tx's were successfully sent to the blockchain using [Etherscan](https://ropsten.etherscan.io/). Choose the correct blockchain (Ropsten here).
 
