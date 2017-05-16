@@ -100,7 +100,7 @@ See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src
 
 Once your sync is fully operational, you want to send a transaction to the blockchain. Tx's are sent the following way :  
 ```
-    private TransactionReceipt sendTxAndWait(byte[] receiveAddress, byte[] data) throws InterruptedException {
+private TransactionReceipt sendTxAndWait(byte[] receiveAddress, byte[] data) throws InterruptedException {
 
         byte[] senderPrivateKey = Hex.decode("");
         byte[] fromAddress = ECKey.fromPrivate(senderPrivateKey).getAddress();
