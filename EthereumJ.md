@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 We integrated EthereumJ in our project via a gradle modification. We added EthereumJ as well as the solcJ compiler as dependencies to our gradle project this way : 
 ```
@@ -26,4 +26,38 @@ You can run your project from your IDE, or from the command line using this :
 ```
 > cd path/to/your/folder
 > ./gradlew run [-PmainClass=<sample class>]
+```
+
+## Introduction to the Protocol
+
+As said before, our goal is to sync the blockchain, add a listener, compile and deploy our contract to the blockchain and then call its inherent functions.  
+In order to run our tests we are using the *Ropsten Testnet Blockchain* so we don't need to pay _real_ ether for every transaction we send. In order to synchronize with Ropsten, you need to edit the [configuration file](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/resources/ethereumj.conf) of EthereumJ to your needs. for instance : 
+```
+peer.discovery = {
+
+     enabled = true;
+
+         ip.list = [
+         "94.242.229.4:40404",
+        "94.242.229.203:30303",
+        "128.199.55.137:30303",
+        "52.169.94.142:30303",
+
+        # Geth discovery nodes
+        "54.94.239.50:30303",
+        "52.16.188.185:30303",
+        "52.74.57.123:30303"
+        ]
+   /*...*/
+}
+
+peer.networkId = 3
+genesis = ropsten.json
+
+database {
+    # place to save physical storage files
+    dir = database-ropsten
+}
+
+   /*...*/
 ```
