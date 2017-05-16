@@ -38,7 +38,7 @@ peer.discovery = {
      enabled = true;
 
          ip.list = [
-         "94.242.229.4:40404",
+        "94.242.229.4:40404",
         "94.242.229.203:30303",
         "128.199.55.137:30303",
         "52.169.94.142:30303",
@@ -58,6 +58,6 @@ database {
     # place to save physical storage files
     dir = database-ropsten
 }
-
-   /*...*/
-```
+```  
+Note that you can adjust everything to your needs, from the type of the synchronization to the folder where you want to store the database (i.e the blockchain).
+ 
