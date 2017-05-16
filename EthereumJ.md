@@ -69,15 +69,15 @@ In order to synchronize with a blockchain, you need to make use of the following
 Note that we pass the configuration as a parameter to the function.  
 Once you've successfully began the synchronization, you need to add a "listener" to keep tracking the instance life-cycle from node discovery till the sync completion :  
 ```
+/**
+* The main EthereumJ callback.
+*/
 
-    /**
-     * The main EthereumJ callback.
-     */
-    EthereumListener listener = new EthereumListenerAdapter() {
-        @Override
+EthereumListener listener = new EthereumListenerAdapter() {   
+       @Override
         public void onSyncDone(SyncState state) {
-            synced = true;
-        }
+             synced = true;
+       }
 /*...*/
 
         @Override
