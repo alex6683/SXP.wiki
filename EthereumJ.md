@@ -98,7 +98,7 @@ See [here](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src
 
 ### Sending Transactions
 
-Once your sync is fully operational, you want to send a transaction to the blockchain. Tx's are sent the following way :  
+Once your sync is fully operational, you want to send a transaction to the blockchain. Tx's are sent using the following method :  
 ```
 private TransactionReceipt sendTxAndWait(byte[] receiveAddress, byte[] data) throws InterruptedException {
 
