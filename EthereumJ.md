@@ -20,3 +20,10 @@ dependencies {
 
 for the whole installation process, see the official repo [here](https://github.com/ethereum/ethereumj).
 
+## Running
+
+You can run your project from your IDE, or from the command line using this :  
+```
+> cd path/to/your/folder
+> ./gradlew run [-PmainClass=<sample class>]
+```
