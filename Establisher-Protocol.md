@@ -87,7 +87,7 @@ bcEstablisherB.sign(bcContractA) ;
 
 ### Verifications
 
-The verifications are made via the use of getters, and ensure that the contract is finalized only if the two users have signed. If not, the protocol is aborted and the trade canceled :  
+The verifications are made via the use of getters, and ensure that the contract is finalized only if the two users have signed. So there is a two-steps verifications, via the [Solidity](https://github.com/alex6683/SXP/blob/master/src/main/java/protocol/impl/blockChain/SolidityContract.java) source code, and via the class [BlockchainContract](https://github.com/alex6683/SXP/blob/master/src/main/java/protocol/impl/blockChain/BlockChainContract.java). We also check our contract's hashes to ensure they have not been corrupted during the signature process. If all the verifications does not pass, the protocol is aborted and the trade canceled.
 ```
     public boolean checkContrat(EstablisherContract<BigInteger, EthereumKey, EthereumSignature, EthereumSigner> contrat) {
         if(!this.equals(contrat) && !this.isFinalized())
@@ -97,4 +97,3 @@ The verifications are made via the use of getters, and ensure that the contract 
         return true ;
     }
 ```
-See [here](https://github.com/alex6683/SXP/blob/master/src/main/java/protocol/impl/blockChain/BlockChainContract.java) for full documentation.
