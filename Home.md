@@ -11,7 +11,7 @@ Our work in depth :
 * [Establisher Protocol](https://github.com/alex6683/SXP/wiki/Establisher-Protocol)
 
 TODO :  
-* [Multi-Parti Contract]
+* [Multi-Party Contract]
 * [Deployer of the Contract]
 * [Signature Time limit]
 * [Nameless Signature]
