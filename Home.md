@@ -12,6 +12,6 @@ Our work in depth :
 
 TODO :  
 * [Multi-Party Contract](https://github.com/alex6683/SXP/wiki/TODO#multi-party-contract)
-* [Deployer of the Contract]
-* [Signature Time limit]
-* [Nameless Signature]
+* [Deployer of the Contract](https://github.com/alex6683/SXP/wiki/TODO#deployer-of-the-contract)
+* [Signature Time limit](https://github.com/alex6683/SXP/wiki/TODO#signature-time-limit)
+* [Nameless Signature](https://github.com/alex6683/SXP/wiki/TODO#nameless-signature)
