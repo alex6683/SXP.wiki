@@ -6,9 +6,13 @@ The goal here is to allow the creation of a contract which could be signed and e
 
 At some point, it will become necessary to reflect on whom should be the deployer of the contract, i.e the member that will initiate the process of deploying the contract on the Blockchain. Potential choices are : 
 * Choose a random member between the active participants of the contract.
-* Choose the member who iniatiated the contract as responsible for the deployment.
+* Choose the member who initiated the contract as responsible for the deployment.
 * Let the members of the contract reach a consensus on whom should be the one to deploy.
 * Other great ideas are welcome
+
+## Key Generation 
+
+Ethereum works with a pair of asymmetric keys, one public and the other private. These are a necessity to send Transactions to the Blockchain and ensure the authenticity of the sender. In our implementation, due to time limitations and compatibility issues, we made it so that our user possess an EthereumKey, which consists in the asymmetric key pair for Ethereum. The issue is that the key are generated as BigInteger values, and this choice is questionable under multiple aspects (storage, security, compatibility..). A solution to this issue would be to use hexadecimal form, or a byte tab. 
 
 ## Signature Time-Limit
 
