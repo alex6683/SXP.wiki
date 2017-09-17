@@ -25,8 +25,10 @@ In order to fully understand SmartContracts, take a look at the [Solidity Docume
 
 ## Blockchain  
 
-
+See Euthereum blockchain:
+* [Etherchain.org](https://etherchain.org/)
+* [Etherscan.io](https://etherscan.io/)
 
 ## Mining
 
-
+See [Mining](https://github.com/alex6683/SXP/wiki/Mining)
