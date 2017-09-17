@@ -17,4 +17,5 @@ TODO :
 * [Signature Time limit](https://github.com/alex6683/SXP/wiki/TODO#signature-time-limit)
 * [Nameless Signature](https://github.com/alex6683/SXP/wiki/TODO#nameless-signature)
 
-[Mining](https://github.com/alex6683/SXP/wiki/Mining)
+More : 
+* [Mining](https://github.com/alex6683/SXP/wiki/Mining)
