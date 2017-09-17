@@ -10,6 +10,6 @@ Why is Mining so important ? Because this is the process that allows to validate
 This method create a competition between the miners onto the next block to commit, in order to prevent the same miner from validating consecutive blocks. This is what keeps the process safe from validating fraudulent transactions.
 In order to commit a block, miners try every possible combinations until they find the result of a hash function corresponding to the block. The odds to be the miner who'll succeed in validating the block depends on the ratio between his computing power and the one of the other miners. This makes the committing process random.
 
-## Financial
+## Financial Reward
 
 Last but not least, mining is an interesting process because it allows to obtain a financial reward in ether, which is the crypto-currency required to send transaction on the Ethereum Blockchain. This financial reward is due to the fact miners use their own computing power to maintain the ecosystem, i.e their own electricity.
